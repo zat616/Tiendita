@@ -10,3 +10,10 @@ nav ol{
     list-style: none;
     padding: 0;
 }
+
+#contenedor {
+    width: 80;
+    height: 200px;
+    margin: 20px auto;
+    border: 2px solid black;
+}
